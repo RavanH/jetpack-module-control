@@ -1,0 +1,14 @@
+TODO:
+* FIX issue : disable Social also disables others like Newsletter !!!!!
+* test WP 7.2
+* test blueprint.json live preview
+
+1.8
+
+* See what we can do to blacklist AI
+* Move settings to Jetpack submenu page
+* Create a link to the old Modules page /wp-admin/admin.php?page=jetpack_modules
++ Options to remove admin links:
+  - Jetpack Manage NOT POSSIBLE YET.
+  - Activity Log NOT POSSIBLE YET.
++ Implement products blacklist via my_jetpack_products_classes filter. NOT POSSIBLE YET.
